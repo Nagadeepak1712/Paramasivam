@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paramasivam J | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<div class="cursor-dot" data-cursor-dot></div>
+<div class="cursor-outline" data-cursor-outline></div>
+<canvas id="particles-canvas"></canvas>
+<nav class="navbar">
+    <div class="logo">PARAMASIVAM J</div>
+    <ul class="nav-links">
+        <li><a href="#hero"><ion-icon name="home-outline"></ion-icon> Home</a></li>
+        <li><a href="#about"><ion-icon name="person-outline"></ion-icon> About</a></li>
+        <li><a href="#experience"><ion-icon name="briefcase-outline"></ion-icon> Experience</a></li>
+        <li><a href="#skills"><ion-icon name="code-slash-outline"></ion-icon> Skills</a></li>
+        <li><a href="#projects"><ion-icon name="layers-outline"></ion-icon> Projects</a></li>
+        <li><a href="#contact"><ion-icon name="mail-outline"></ion-icon> Contact</a></li>
+    </ul>
+    <div class="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </div>
+</nav>
+
+<main>
+    <section id="hero" class="fade-in">
+        <div class="hero-content">
+            <h1>Hello, I'm <br><span>Paramasivam J</span></h1>
+            <h2>B.E (CSE) Student & Developer</h2>
+            <div class="location-tag">
+                <span><ion-icon name="location"></ion-icon> Kariapatti, India</span>
+            </div>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary"><ion-icon name="eye-outline"></ion-icon> View Work</a>
+                <a href="#contact" class="btn btn-secondary"><ion-icon name="chatbubble-outline"></ion-icon> Contact
+                    Me</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="hero_image.jpg" alt="Paramasivam J - Developer Avatar">
+        </div>
+    </section>
+
+    <section id="about" class="section fade-in hidden">
+        <h2 class="section-title">About <span class="highlight">Me</span></h2>
+        <div class="about-grid">
+            <div class="about-text card glasseffect">
+                <h3><ion-icon name="person-text-outline"></ion-icon> Professional Summary</h3>
+                <p>I am a punctual, hard-working, and inquisitive B.E(CSE) student at Kamaraj College of Engineering
+                    and Technology. With a strong foundation in Java, Python, and Web Development, I have
+                    successfully executed projects involving Deep Learning and Machine Learning. I am passionate
+                    about innovation, evidenced by my participation in hackathons and NCC achievements.</p>
+            </div>
+            <div class="education-card card glasseffect">
+                <h3><ion-icon name="school-outline"></ion-icon> Education</h3>
+                <div class="edu-item">
+                    <h4><ion-icon name="laptop-outline"></ion-icon> B.E (CSE)</h4>
+                    <p class="institution">Kamaraj College of Engineering and Technology</p>
+                    <p class="year">2022 - Present</p>
+                    <p class="grade">CGPA: 7.42 (Till 6th Sem)</p>
+                </div>
+                <div class="edu-item">
+                    <h4><ion-icon name="book-outline"></ion-icon> HSC (Bio-Maths)</h4>
+                    <p class="institution">SBK Higher Secondary School</p>
+                    <p class="year">2021</p>
+                    <p class="grade">85.45%</p>
+                </div>
+                <div class="edu-item">
+                    <h4><ion-icon name="ribbon-outline"></ion-icon> SSLC</h4>
+                    <p class="institution">Amala High School</p>
+                    <p class="year">2019</p>
+                    <p class="grade">79.8%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section fade-in hidden">
+        <h2 class="section-title">Values & <span class="highlight">Experience</span></h2>
+        <div class="experience-grid">
+            <div class="card experience-card">
+                <div class="card-header">
+                    <h3>Machine Learning Intern</h3>
+                    <span class="company">Winways Complete Open Source Pvt., Ltd.</span>
+                    <span class="date">June 2024 (15 Days)</span>
+                </div>
+                <div class="card-body">
+                    <p>Executed a project on <strong>EV Motor Temperature Rise Prediction</strong> using Machine
+                        Learning. Gained exposure to ML processes and professional workflows.</p>
+                </div>
+            </div>
+            <div class="card experience-card">
+                <div class="card-header">
+                    <h3>Web Development Intern</h3>
+                    <span class="company">Kevell Guru, Madurai</span>
+                    <span class="date">Dec 2023 (15 Days)</span>
+                </div>
+                <div class="card-body">
+                    <p>Completed a "Tourist Booking" project using HTML & CSS. Developed creative design skills and
+                        learned frontend fundamentals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section fade-in hidden">
+        <h2 class="section-title">Technical <span class="highlight">Skills</span></h2>
+        <div class="skills-container">
+            <div class="skill-category card">
+                <h3>Languages</h3>
+                <div class="tags">
+                    <span class="tag"><img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+                        Java</span>
+                    <span class="tag"><img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+                            alt="Python"> Python</span>
+                </div>
+            </div>
+            <div class="skill-category card">
+                <h3>Web Technologies</h3>
+                <div class="tags">
+                    <span class="tag"><img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                            alt="HTML"> HTML</span>
+                    <span class="tag"><img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+                        CSS</span>
+                    <span class="tag"><img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg"
+                            alt="Django"> Django</span>
+                </div>
+            </div>
+            <div class="skill-category card">
+                <h3>Tools</h3>
+                <div class="tags">
+                    <span class="tag"><img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
+                            alt="VS Code"> VS Code</span>
+                    <span class="tag"><img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg"
+                            alt="PyCharm"> PyCharm</span>
+                    <span class="tag"><img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg"
+                            alt="Android"> Android Studio</span>
+                    <span class="tag"><img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg"
+                            alt="Canva"> Canva</span>
+                </div>
+            </div>
+            <div class="skill-category card">
+                <h3>Databases & Core</h3>
+                <div class="tags">
+                    <span class="tag"><img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+                            alt="MySQL"> MySQL</span>
+                    <span class="tag"><img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg"
+                            alt="SQL"> MS-SQL</span>
+                    <span class="tag"><ion-icon name="git-network-outline"></ion-icon> DSA</span>
+                    <span class="tag"><ion-icon name="extension-puzzle-outline"></ion-icon> DBMS</span>
+                    <span class="tag"><ion-icon name="cube-outline"></ion-icon> OOPs</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section fade-in hidden">
+        <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+        <div class="projects-grid">
+            <div class="card project-card">
+                <h3>Deepfake Video Detection</h3>
+                <p class="project-tags"><span class="neon-text-cyan">DL</span> <span
+                        class="neon-text-purple">Python</span> <span class="neon-text-cyan">Flask</span></p>
+                <p>Developed a robust solution for face liveness detection using ResNet50 & LSTM models. Trained on
+                    FaceForensics++ dataset to identify subtle differences between real and deepfake facial data,
+                    ensuring reliable biometric authentication.</p>
+            </div>
+            <!-- Achievements as a pseudo-project or separate cards -->
+            <div class="card project-card achievement-card">
+                <h3>Build-a-thon 2025 Winner</h3>
+                <p class="project-tags"><span class="neon-text-purple">1st Place</span> <span
+                        class="neon-text-cyan">Innovation</span></p>
+                <p>Won 1st place & 3000 cash prize at Kamaraj College of Engg & Tech.</p>
+            </div>
+            <div class="card project-card achievement-card">
+                <h3>Top </> Coders Event</h3>
+                <p class="project-tags"><span class="neon-text-purple">2nd Place</span> <span
+                        class="neon-text-cyan">eBOX</span></p>
+                <p>Secured 2nd place showcasing exceptional coding and problem-solving skills.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="section fade-in hidden">
+        <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+        <div class="contact-container card">
+            <div class="contact-info">
+                <p><strong><ion-icon name="mail"></ion-icon> Email:</strong> paramasivam8841@gmail.com</p>
+                <p><strong><ion-icon name="call"></ion-icon> Phone:</strong> +91 8667357127</p>
+                <p><strong><ion-icon name="logo-linkedin"></ion-icon> LinkedIn:</strong> paramasivam-j-</p>
+            </div>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Paramasivam J. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+
+</html>
